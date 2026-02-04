@@ -17,4 +17,8 @@ Este projeto consiste em um formulário estático, criado para praticar e demons
 - HTML5  
 - CSS3  
 
+<<<<<<< HEAD
+=======
+## 📂 Estrutura do Projeto
+>>>>>>> 944b8ed791ae7f9cba144236e626d871c495ce85
 
